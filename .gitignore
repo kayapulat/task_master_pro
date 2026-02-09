@@ -1,0 +1,15 @@
+# Flutter/Dart
+/build/
+.dart_tool/
+.packages
+.pub/
+.idea/
+
+# Android
+.gradle/
+local.properties
+captures
+gen/
+
+# iOS
+.DS_Store
